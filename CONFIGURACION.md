@@ -16,8 +16,8 @@ Tu Riqurita usa tablas con prefijo `tr_` para mantener sus datos separados de ot
 ## 3. Conectar ambas páginas
 En Supabase abre **Project Settings → API** y copia el Project URL y la clave pública **anon** (publishable/anon).
 En los archivos `catalogo.html` y `admin.html`, sustituye:
-- `PEGA_AQUI_TU_URL_DE_SUPABASE` por el Project URL.
-- `PEGA_AQUI_TU_CLAVE_ANON` por la clave pública anon.
+- `https://qkzxgpskuuunffrlekmt.supabase.co` por el Project URL.
+- `sb_publishable_Sdo8r7E_XSKbEfeCWXJVlQ_BqvwySCc` por la clave pública anon.
 
 No pongas nunca la clave `service_role` en estos archivos ni la compartas.
 
