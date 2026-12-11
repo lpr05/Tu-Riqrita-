@@ -1,7 +1,7 @@
 # Puesta en marcha de Tu Riqurita
 
 ## Enlaces previstos
-- Catálogo: https://lpr05.github.io/Tu-Riqrita-/
+- Portada: https://lpr05.github.io/Tu-Riqrita-/\n- Catálogo: https://lpr05.github.io/Tu-Riqrita-/catalogo.html
 - Administración: https://lpr05.github.io/Tu-Riqrita-/admin.html
 
 ## 1. Publicar la web
@@ -15,7 +15,7 @@ Tu Riqurita usa tablas con prefijo `tr_` para mantener sus datos separados de ot
 
 ## 3. Conectar ambas páginas
 En Supabase abre **Project Settings → API** y copia el Project URL y la clave pública **anon** (publishable/anon).
-En los archivos `index.html` y `admin.html`, sustituye:
+En los archivos `catalogo.html` y `admin.html`, sustituye:
 - `PEGA_AQUI_TU_URL_DE_SUPABASE` por el Project URL.
 - `PEGA_AQUI_TU_CLAVE_ANON` por la clave pública anon.
 
